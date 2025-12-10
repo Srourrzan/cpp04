@@ -6,13 +6,14 @@
 class Animal
 {
 public:
-    Animal();
-    ~Animal();
-    Animal(std::string const &type);
-    
-
+  Animal( );
+  virtual ~Animal( );
+	Animal( Animal const & src );
+  Animal( std::string const &type );
+	Animal & operator= ( Animal const & rhs );
+  virtual void makeSound ( ) const ;
 protected:
-    std::string type;
+  std::string _type;
 };
 
 #endif 
