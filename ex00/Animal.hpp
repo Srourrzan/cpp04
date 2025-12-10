@@ -12,6 +12,8 @@ public:
   Animal( std::string const &type );
 	Animal & operator= ( Animal const & rhs );
   virtual void makeSound ( ) const ;
+  std::string const & getType( ) const;
+
 protected:
   std::string _type;
 };

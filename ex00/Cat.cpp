@@ -2,7 +2,7 @@
 #include <iostream>
 
 Cat::Cat()
-	: _type("Cat")
+	: Animal("Cat")
 {
 	std::cout << "Cat default constructor called"
 						<< std::endl;
@@ -17,7 +17,7 @@ Cat::~Cat()
 }
 
 Cat::Cat( Cat const & src)
-	: _type(src._type)
+	: Animal(src._type)
 {
 	std::cout << "Cat copy constructor called"
 						<< std::endl;
@@ -26,7 +26,7 @@ Cat::Cat( Cat const & src)
 
 Cat & Cat::operator= ( Cat const & rhs )
 {
-	std::cout << "Animal assignment operator called"
+	std::cout << "Cat assignment operator called"
 						<< std::endl;
 	if (this != &rhs)
 		this->_type = rhs._type;

@@ -1,4 +1,7 @@
-*.cpp
+classes.cpp
+exmp1.cpp
+test.cpp
+testAnimal.cpp
 a.out
 *.o
 */*.o

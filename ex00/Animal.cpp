@@ -47,3 +47,9 @@ void Animal::makeSound() const
 						<< std::endl;
 	return ;
 }
+
+std::string const & Animal::getType ( ) const
+{
+	std::cout << "Here" << std::endl;
+	return (this->_type);
+}
