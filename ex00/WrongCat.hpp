@@ -13,7 +13,7 @@ public:
 	void makeSound( ) const ;
 
 private:
-	std::string _type;
+
 };
 
 #endif

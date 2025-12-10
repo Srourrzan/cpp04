@@ -1,0 +1,22 @@
+#ifndef CAT_H
+# define CAT_H
+
+# include "Brain.hpp"
+# include "Animal.hpp"
+
+class Cat: public Animal
+{
+public:
+	Cat( );
+	virtual ~Cat( );
+	Cat( Cat const & src );
+	virtual void makeSound( ) const ;
+	Cat & operator= ( Cat const & rhs );
+	const std::string& getIdea( int index ) const;
+	void setIdea(int index, std::string const & idea);
+
+private:
+	Brain* _brain;
+};
+
+#endif
