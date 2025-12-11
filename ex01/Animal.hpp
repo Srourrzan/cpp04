@@ -13,7 +13,6 @@ public:
   virtual void makeSound ( ) const ;
   std::string const & getType( ) const;
 	Animal & operator= ( Animal const & rhs );
-  
 
 protected:
   std::string _type;

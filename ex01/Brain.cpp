@@ -5,12 +5,14 @@ Brain::Brain( )
 {
   std::cout << "Brain has been constructed"
 						<< std::endl;
+	return ;
 }
 
 Brain::~Brain()
 {
 	std::cout << "Brain has been deconstructed"
 						<< std::endl;
+	return ;
 }
 
 Brain::Brain( Brain const & src )
@@ -39,12 +41,14 @@ void Brain::setIdea(int index, std::string const &idea)
 {
 	if (index >=0 && index < 100)
 		this->_ideas[index] = idea;
+	return ;
 }
 
 const std::string& Brain::getIdea(int index) const
 {
+	static const std::string empty = "";
+	
 	if (index >= 0 && index < 100)
 		return _ideas[index];
-	static const std::string empty = "";
 	return (empty);
 }

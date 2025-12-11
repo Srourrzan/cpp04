@@ -12,8 +12,8 @@ public:
 	Cat( Cat const & src );
 	virtual void makeSound( ) const ;
 	Cat & operator= ( Cat const & rhs );
-	const std::string& getIdea( int index ) const;
-	void setIdea(int index, std::string const & idea);
+	virtual const std::string& getIdea( int index ) const;
+	virtual void setIdea(int index, std::string const & idea);
 
 private:
 	Brain* _brain;

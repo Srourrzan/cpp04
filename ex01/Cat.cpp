@@ -1,5 +1,4 @@
 #include "Cat.hpp"
-
 #include <iostream>
 
 Cat::Cat()
@@ -24,7 +23,7 @@ Cat::Cat( Cat const & src )
 {
 	std::cout << "Cat copy constructor called"
 						<< std::endl;
-	this->_brain = new Brain();
+	this->_brain = new Brain(*src._brain);
 	return ;
 }
 
